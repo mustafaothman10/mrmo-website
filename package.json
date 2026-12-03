@@ -1,0 +1,22 @@
+{
+  "name": "my-website",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mustafaothman10/mrmo-website.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mustafaothman10/mrmo-website/issues"
+  },
+  "homepage": "https://github.com/mustafaothman10/mrmo-website#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.9"
+  }
+}
